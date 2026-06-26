@@ -38,10 +38,10 @@
 
 ```bash
 # 方式一：直接下载
-wget https://raw.githubusercontent.com/你的用户名/socks5-global-proxy/main/socks.sh
+wget https://raw.githubusercontent.com/xikkcn/socks5-global-proxy/main/socks.sh
 
 # 方式二：克隆仓库
-git clone https://github.com/你的用户名/socks5-global-proxy.git
+git clone https://github.com/xikkcn/socks5-global-proxy.git
 cd socks5-global-proxy
 ```
 
